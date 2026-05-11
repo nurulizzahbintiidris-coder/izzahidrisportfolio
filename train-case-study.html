@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<link rel="stylesheet" href="nav.css">
+<link rel="stylesheet" href="train-case-study.css">
+
+<title>Train Case Study</title>
+
+<style>
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0a0f2c, #050814);
+  color: #e6ecff;
+  padding-top: 90px;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;
+
+  background: rgba(5, 8, 20, 0.85);
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(77,166,255,0.3);
+
+  z-index: 999;
+}
+
+.logo {
+  color: #4da6ff;
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: 0 0 12px #1a75ff;
+}
+
+/* ================= TITLE ================= */
+.title {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #4da6ff;
+  margin-bottom: 15px;
+
+  text-shadow: 0 0 15px #1a75ff;
+  letter-spacing: 1px;
+}
+
+/* ================= NOTE ================= */
+.note {
+  text-align: center;
+  color: #aab6ff;
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ================= BOX ================= */
+.box {
+  background: rgba(10, 15, 44, 0.7);
+  border: 1px solid rgba(77,166,255,0.25);
+  border-radius: 16px;
+
+  padding: 22px;
+  margin-bottom: 22px;
+
+  box-shadow: 0 0 25px rgba(26,117,255,0.08);
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 30px rgba(26,117,255,0.2);
+}
+
+.box h2 {
+  color: #4da6ff;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.box p {
+  line-height: 1.7;
+  color: #d6ddff;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+
+  padding: 12px 22px;
+
+  background: linear-gradient(135deg, #4da6ff, #1a75ff);
+  color: #000;
+
+  text-decoration: none;
+  border-radius: 10px;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 18px #1a75ff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .box {
+    padding: 16px;
+  }
+}
+.qr-box {
+  text-align: center;
+}
+
+.qr-box img {
+  width: 180px;
+  margin-top: 10px;
+
+  border-radius: 12px;
+  border: 2px solid #1a75ff;
+
+  box-shadow: 0 0 15px rgba(26,117,255,0.3);
+}
+
+.qr-text {
+  color: #aab6ff;
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <h2 class="logo">Izzah Portfolio</h2>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skill.html">Skills</a></li>
+    <li><a href="project.html">Projects</a></li>
+    <li><a href="fyp.html">FYP Progress</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+
+<!-- TITLE -->
+<h1 class="title">🚆 Fast & Furious Train Ticket Reservation</h1>
+
+<!-- NOTE -->
+<p class="note">
+⚠ Project demo based on video documentation (original files lost due to laptop issue)
+</p>
+
+<!-- CONTENT -->
+<div class="container">
+
+<div class="box">
+    <h2>📌 Overview</h2>
+<p>
+A web-based train ticket reservation system designed to help users book train tickets quickly and manage their travel details efficiently.
+</p>
+</div>
+
+<div class="box">
+<h2>❗ Problem</h2>
+<p>
+Users often face difficulties with long booking processes, unclear train schedules, and physical ticket management.
+</p>
+</div>
+
+<div class="box">
+<h2>💡 Solution</h2>
+<p>
+Developed a fast and user-friendly reservation system that allows users to book tickets online, check train schedules, and download QR-code tickets instantly.
+</p>
+</div>
+
+<div class="box">
+<h2>⭐ Features</h2>
+<p>
+- Book train tickets online<br>
+- View and manage bookings<br>
+- Check train schedules<br>
+- Booking history tracking<br>
+- QR code ticket generation<br>
+- Download ticket in PDF format<br>
+- Simple and responsive UI
+</p>
+</div>
+<div class="box qr-box">
+  <h2>📱 QR Demo</h2>
+
+  <p class="qr-text">
+    Scan QR code below to view project demo / prototype
+  </p>
+
+  <img src="trainscan.jpeg" alt="QR Code">
+
+  <p class="qr-text">
+    (Link to video youtube )
+  </p>
+</div>
+<div style="text-align:center;">
+  <a href="project.html" class="btn">← Back to Projects</a>
+</div>
+
+</div>
+
+</body>
+<body>
+
+<!-- semua content kau -->
+
+<div id="footer"></div>
+
+<script>
+fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer").innerHTML = data;
+  });
+</script>
+
+</body>
+</html>
+</html>

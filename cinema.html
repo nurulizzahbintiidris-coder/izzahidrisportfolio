@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CineFusion Project</title>
+
+<style>
+
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI",sans-serif;
+}
+
+body{
+  background:#050814;
+  color:white;
+}
+
+/* ================= TITLE ================= */
+.title{
+  text-align:center;
+  font-size:2rem;
+  color:#4da6ff;
+  margin:40px 0 20px;
+  text-shadow:0 0 10px #1a75ff;
+}
+
+/* ================= CONTAINER ================= */
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+}
+
+/* ================= BOX ================= */
+.box{
+  background:#0a0f2c;
+  border:1px solid #1a75ff;
+  border-radius:14px;
+
+  padding:20px;
+  margin-bottom:20px;
+}
+
+/* ================= TEXT ================= */
+.box h2{
+  color:#4da6ff;
+  margin-bottom:10px;
+}
+
+.box p{
+  line-height:1.6;
+  color:#d6ddff;
+}
+
+/* ================= LIST ================= */
+ul{
+  margin-left:20px;
+  line-height:1.8;
+  color:#d6ddff;
+}
+
+/* ================= SCREENSHOT GRID ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.grid img{
+  width:100%;
+  height:220px;
+
+  object-fit:cover;
+
+  border-radius:10px;
+  border:1px solid #1a75ff;
+
+  transition:0.3s;
+}
+
+.grid img:hover{
+  transform:scale(1.03);
+  filter:brightness(1.1);
+}
+
+/* ================= QR SECTION ================= */
+.qr{
+  text-align:center;
+}
+
+.qr img{
+  width:180px;
+  margin-top:10px;
+
+  border-radius:12px;
+  border:2px solid #1a75ff;
+
+  box-shadow:0 0 15px rgba(26,117,255,0.3);
+}
+
+/* ================= BUTTON ================= */
+.btn{
+  display:inline-block;
+  margin-top:15px;
+
+  padding:10px 18px;
+
+  background:#4da6ff;
+  color:black;
+
+  text-decoration:none;
+  border-radius:8px;
+
+  transition:0.3s;
+}
+
+.btn:hover{
+  box-shadow:0 0 15px #1a75ff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+.grid{
+  grid-template-columns:1fr;
+}
+
+}.note{
+  text-align:center;
+  color:#aab6ff;
+  margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TITLE -->
+<h1 class="title">🎬 CineFusion Movie Hub</h1>
+<!-- NOTE -->
+<p class="note">
+⚠ Project demo based on video documentation (original files lost due to laptop issue)
+</p>
+
+<div class="container">
+
+<!-- OVERVIEW -->
+<div class="box">
+<h2>📌 Overview</h2>
+
+<p>
+A web-based movie recommendation platform that helps users discover movies and streaming content from multiple platforms in one place.
+</p>
+</div>
+
+<!-- PROBLEM -->
+<div class="box">
+<h2>❗ Problem</h2>
+
+<p>
+Users find it difficult to search, compare ratings, and get recommendations because movie information is scattered across different streaming platforms.
+</p>
+</div>
+
+<!-- SOLUTION -->
+<div class="box">
+<h2>💡 Solution</h2>
+
+<p>
+Developed a centralized web application that integrates TMDB and OMDb APIs to provide movie search, ratings, trending content, and personalized recommendations.
+</p>
+</div>
+
+<!-- FEATURES -->
+<div class="box">
+<h2>⭐ Features</h2>
+
+<ul>
+  <li>Movie search system</li>
+  <li>Personalized recommendations</li>
+  <li>TMDB & OMDb API integration</li>
+  <li>Watchlist and favorites</li>
+  <li>Trending movie display</li>
+  <li>Responsive web interface</li>
+</ul>
+</div>
+
+
+<!-- QR SECTION -->
+<div class="box qr">
+<h2>📱 QR Demo</h2>
+
+<p>
+Scan to view project demo / prototype
+</p>
+
+<img src="cinema.jpeg" alt="QR Code">
+
+<br>
+
+<a href="https://www.youtube.com/embed/lzvDWzRilE0" class="btn" target="_blank">
+View Project
+</a>
+
+</div>
+
+</div>
+</div>
+<!-- BACK BUTTON -->
+<div style="text-align:center;">
+  <a href="project.html" class="btn">← Back to Projects</a>
+</div>
+<body>
+
+<!-- semua content kau -->
+
+<div id="footer"></div>
+
+<script>
+fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer").innerHTML = data;
+  });
+</script>
+
+</body>
+</html>
+</body>
+</html>

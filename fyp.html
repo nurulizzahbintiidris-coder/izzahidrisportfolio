@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FYP Dashboard</title>
+
+<link rel="stylesheet" href="nav.css">
+
+<style>
+
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI",sans-serif;
+}
+
+body{
+  background:#050814;
+  color:white;
+  padding-top:90px;
+}
+
+/* ================= MAIN ================= */
+.main{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+/* ================= HEADER ================= */
+.header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.header h1{
+  font-size:2.3rem;
+  color:#4da6ff;
+  text-shadow:0 0 10px #1a75ff;
+  margin-bottom:10px;
+}
+
+.header p{
+  color:#aab6ff;
+}
+
+/* ================= BOX ================= */
+.box{
+  background:#0a0f2c;
+  border:1px solid #1a75ff;
+
+  border-radius:14px;
+
+  padding:25px;
+  margin-bottom:20px;
+
+  box-shadow:0 0 15px rgba(26,117,255,0.15);
+}
+
+/* ================= TEXT ================= */
+.box h2{
+  color:#4da6ff;
+  margin-bottom:12px;
+}
+
+.box p{
+  color:#d6ddff;
+  line-height:1.8;
+}
+
+.box ul{
+  margin-left:20px;
+  line-height:1.8;
+  color:#d6ddff;
+}
+
+/* ================= NOTE ================= */
+.note{
+  text-align:center;
+  color:#cfd6ff;
+  line-height:1.8;
+}
+
+/* ================= PROGRESS ================= */
+.progress-section{
+  text-align:center;
+  margin:40px 0;
+}
+
+/* CIRCLE */
+.circle-wrap{
+  width:160px;
+  height:160px;
+
+  margin:auto;
+  position:relative;
+}
+
+.circle{
+  width:160px;
+  height:160px;
+
+  border-radius:50%;
+
+  background:
+  conic-gradient(
+  #1a75ff 0% 100%,
+  #1a1f3a 100% 100%
+  );
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  box-shadow:0 0 20px rgba(26,117,255,0.3);
+}
+
+.inside-circle{
+  width:120px;
+  height:120px;
+
+  background:#050814;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:#4da6ff;
+  font-size:26px;
+  font-weight:bold;
+
+  box-shadow:inset 0 0 15px rgba(26,117,255,0.2);
+}
+
+.progress-section h3{
+  margin-top:20px;
+  margin-bottom:10px;
+
+  color:#4da6ff;
+}
+
+.progress-section p{
+  color:#cfd6ff;
+}
+
+/* ================= TITLE ================= */
+.section-title{
+  text-align:center;
+  color:#4da6ff;
+  margin:40px 0 25px;
+
+  text-shadow:0 0 10px #1a75ff;
+}
+
+/* ================= GRID ================= */
+.card-container{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+/* ================= CARD ================= */
+.card{
+  background:#0a0f2c;
+
+  border:1px solid #1a75ff;
+
+  border-radius:14px;
+
+  padding:20px;
+
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+
+  box-shadow:0 0 20px rgba(26,117,255,0.25);
+}
+
+.card h3{
+  color:#4da6ff;
+  margin-bottom:15px;
+}
+
+/* ================= BAR ================= */
+.bar{
+  width:100%;
+  height:10px;
+
+  background:#1a1f3a;
+
+  border-radius:20px;
+
+  overflow:hidden;
+}
+
+.fill{
+  height:100%;
+
+  background:
+  linear-gradient(
+  90deg,
+  #1a75ff,
+  #4da6ff
+  );
+}
+
+.card p{
+  margin-top:12px;
+  color:#cfd6ff;
+}
+
+/* ================= BUTTON ================= */
+.btn{
+  display:inline-block;
+
+  margin-top:15px;
+
+  padding:10px 18px;
+
+  background:#4da6ff;
+  color:black;
+
+  text-decoration:none;
+
+  border-radius:8px;
+
+  transition:0.3s;
+}
+
+.btn:hover{
+  box-shadow:0 0 15px #1a75ff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+.card-container{
+  grid-template-columns:1fr;
+}
+
+.header h1{
+  font-size:1.8rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+  <h2 class="logo">Izzah Portfolio</h2>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skill.html">Skills</a></li>
+    <li><a href="project.html">Projects</a></li>
+    <li><a href="fyp.html">FYP Progress</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+</nav>
+
+<div class="main">
+
+<!-- HEADER -->
+<div class="header">
+
+  <h1>🩸 FYP Progress Dashboard</h1>
+
+  <p>
+    Smart Web-Based Blood Donation Management System
+  </p>
+
+</div>
+
+<!-- NOTE -->
+<div class="box">
+
+  <p class="note">
+    ⚠ Full system interface and source code are currently not publicly available
+    as the project is still under evaluation and verification process.
+    Detailed system demonstration will only be shared during interview
+     sessions to avoid plagiarism and unauthorized duplication.
+  </p>
+
+</div>
+
+<!-- PROGRESS -->
+<div class="progress-section">
+
+  <div class="circle-wrap">
+
+    <div class="circle">
+
+      <div class="inside-circle">
+        100%
+      </div>
+
+    </div>
+
+  </div>
+
+  <h3>Overall Progress</h3>
+
+  <p>
+    Web testing will be done from <b>12 May until 20 May</b>
+  </p>
+
+</div>
+
+<!-- PROBLEM -->
+<div class="box">
+
+  <h2>❗ Problem Statement</h2>
+
+  <p>
+    Blood donation systems currently lack a centralized platform
+    for appointment booking, donor management and real-time updates.
+    Users often face difficulties locating nearby blood donation centres
+    and monitoring blood stock availability.
+  </p>
+
+</div>
+
+<!-- SOLUTION -->
+<div class="box">
+
+  <h2>💡 Solution</h2>
+
+  <p>
+    A smart web-based blood donation management system integrated
+    with Google Maps API, Email notifications via Brevo,
+    SMS notifications via Twilio and WhatsApp notifications via Onyx Berry .
+  </p>
+
+</div>
+
+<!-- FEATURES -->
+<div class="box">
+
+  <h2>⭐ Features</h2>
+
+  <ul>
+    <li>Online appointment booking</li>
+    <li>Donation centre location tracking</li>
+    <li>Email, SMS & WhatsApp notifications</li>
+    <li>Blood inventory management</li>
+    <li>Emergency blood request system</li>
+  </ul>
+
+</div>
+
+<!-- TITLE -->
+<h2 class="section-title">
+  System Modules Progress
+</h2>
+
+<!-- CARDS -->
+<div class="card-container">
+
+  <div class="card">
+    <h3>Registration & Login</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+  <div class="card">
+    <h3>View Blood Donation Centres</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+  <div class="card">
+    <h3>Donation Management</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+  <div class="card">
+    <h3>Donation Booking System</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+  <div class="card">
+    <h3>Blood Stock Management</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+  <div class="card">
+    <h3>Emergency Request Management</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+  <div class="card">
+    <h3>Report & Analysis</h3>
+    <div class="bar">
+      <div class="fill" style="width:100%"></div>
+    </div>
+    <p>100% Completed</p>
+  </div>
+
+</div>
+
+
+
+</div>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+
+<script>
+
+fetch("footer.html")
+.then(res => res.text())
+.then(data => {
+
+document.getElementById("footer").innerHTML = data;
+
+});
+
+</script>
+
+</body>
+</html>

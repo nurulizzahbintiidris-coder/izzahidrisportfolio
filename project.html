@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Projects</title>
+
+<link rel="stylesheet" href="project.css">
+<link rel="stylesheet" href="nav.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <h2 class="logo">Izzah Portfolio</h2>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skill.html">Skills</a></li>
+    <li><a href="project.html">Projects</a></li>
+    <li><a href="fyp.html">FYP Progress</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ================= PROJECT SECTION ================= -->
+<section class="projects">
+
+<h2 class="section-title">My Projects</h2>
+
+<div class="project-container">
+
+  <!-- 1 -->
+  <div class="project-card">
+    <h3>🚆 Fast & Furious Train Ticket Reservation</h3>
+
+    <iframe width="100%" height="315"
+      src="https://www.youtube.com/embed/7dtJnm6vN9w"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+
+    <a href="train-case-study.html" class="btn">View Details</a>
+  </div>
+
+
+  <!-- 4 -->
+  <div class="project-card">
+    <h3>🚀 Hikely Project</h3>
+
+    <iframe width="100%" height="315"
+      src="https://www.youtube.com/embed/nksquVnWozU"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+
+    <a href="hikely.html" class="btn">View Details</a>
+  </div>
+
+  <!-- 5 -->
+  <div class="project-card">
+    <h3>🛍 UI Noire Ecommerce (Wix)</h3>
+
+    <a href="https://nurulizzahbintiidr.wixsite.com/noire" target="_blank">
+      <img src="noire.png" alt="Noire Website">
+    </a>
+
+    <a href="noire.html" class="btn">View Details</a>
+  </div>
+
+  <!-- 6 -->
+  <div class="project-card">
+    <h3>🎨 Perlis Explore UI (Figma)</h3>
+
+    <a href="https://www.figma.com/design/oUeLKYfBjh5VXhbCaHLqgy/ICT551-Project?node-id=11-15&p=f&t=qSG7S9wZ169jlUDx-0" target="_blank">
+      <img src="perlis.png" alt="Figma UI">
+    </a>
+
+    <a href="perlisexplore.html" class="btn">View Details</a>
+  </div>
+
+  <!-- 7 -->
+  <div class="project-card">
+    <h3>🎬 Cinema Ticket Booking System</h3>
+
+    <iframe width="100%" height="315"
+      src="https://www.youtube.com/embed/lzvDWzRilE0"
+      frameborder="0"
+      allowfullscreen>
+    </iframe>
+
+    <a href="cinema.html" class="btn">View Details</a>
+  </div>
+
+  <!-- 8 -->
+  <div class="project-card">
+    <h3>🚗 EZPass Roads UI (Figma)</h3>
+
+    <a href="https://www.figma.com/design/dI23XnbKlscV6JBFoIVDp8/EZPass-Roads?node-id=0-1&p=f" target="_blank">
+      <img src="ezzpass.png" alt="EZPass UI">
+    </a>
+
+    <a href="ezzpass.html" class="btn">View Details</a>
+  </div>
+
+</div>
+
+</section>
+<body>
+
+<!-- semua content kau -->
+
+<div id="footer"></div>
+
+<script>
+fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+    document.getElementById("footer").innerHTML = data;
+  });
+</script>
+
+</body>
+</html>
+</body>
+</html>
